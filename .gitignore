@@ -1,0 +1,10 @@
+# Application
+/application/.vscode
+/application/.expo
+/application/.env
+/application/node_modules
+
+#Backend
+/backend/.vscode
+/backend/.env
+/backend/node_modules
